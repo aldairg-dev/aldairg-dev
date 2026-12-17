@@ -31,7 +31,9 @@ Ingeniero de Sistemas con más de 3 años de experiencia en desarrollo backend. 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,nodejs,express&theme=dark" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,docker,linux,git,postman,idea,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,aws,docker,nginx,linux&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,postman,idea,vscode&theme=dark" />
 </div>
 
 ---
