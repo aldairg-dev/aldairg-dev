@@ -34,6 +34,8 @@ Ingeniero de Sistemas con más de 3 años de experiencia en desarrollo backend. 
   <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,aws,docker,nginx,linux&theme=dark" />
   <br/>
   <img src="https://skillicons.dev/icons?i=git,postman,idea,vscode&theme=dark" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 </div>
 
 ---
@@ -61,6 +63,25 @@ Plataforma SaaS que centraliza la operación de ópticas y profesionales de la s
 - Despliegue contenerizado con Docker y Nginx
 
 `Laravel` `PostgreSQL` `Redis` `AWS S3` `Nginx` `Docker` `Composer`
+
+### WhatsApp Chatbot & Agent Dashboard
+Atención automatizada por WhatsApp con n8n y la API oficial de WhatsApp Cloud (Meta), más un dashboard en Laravel donde varios asesores gestionan las conversaciones en tiempo real.
+
+- Chatbot automatizado con escalamiento a asesores humanos
+- Asignación de chats entre múltiples asesores
+- Envío y seguimiento de mensajes en tiempo real
+- Historial de chats en MongoDB; usuarios y datos estructurados en PostgreSQL
+
+`Laravel` `n8n` `Meta WhatsApp Cloud API` `Webhooks` `MongoDB` `PostgreSQL` `Blade` `JavaScript`
+
+### Automatización de reportes de asegurados e incidencias
+Flujo en n8n que consolida datos de asegurados e incidencias, genera reportes y los envía periódicamente a sus destinatarios, eliminando tareas administrativas manuales.
+
+- Consolidación y procesamiento de datos desde distintas fuentes
+- Generación y distribución programada de reportes
+- Integración entre sistemas mediante APIs REST y webhooks
+
+`n8n` `APIs REST` `Webhooks` `JSON`
 
 <p align="center">
   <a href="https://github.com/aldairg-dev?tab=repositories">Ver todos los repositorios</a>
