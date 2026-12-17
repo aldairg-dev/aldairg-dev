@@ -74,11 +74,12 @@ Atención automatizada por WhatsApp con n8n y la API oficial de WhatsApp Cloud (
 
 `Laravel` `n8n` `Meta WhatsApp Cloud API` `Webhooks` `MongoDB` `PostgreSQL` `Blade` `JavaScript`
 
-### Automatización de reportes de asegurados e incidencias
-Flujo en n8n que consolida datos de asegurados e incidencias, genera reportes y los envía periódicamente a sus destinatarios, eliminando tareas administrativas manuales.
+### Automatización de reportes de aseguradoras e incidencias
+Flujo en n8n que obtiene la información de distintas aseguradoras, procesa los datos de clientes e incidencias y los registra automáticamente en el sistema de una empresa de alquiler de vehículos, eliminando la carga manual.
 
-- Consolidación y procesamiento de datos desde distintas fuentes
-- Generación y distribución programada de reportes
+- Extracción de datos desde múltiples aseguradoras
+- Creación automática de clientes e incidencias en el sistema de la empresa
+- Reportes automáticos cada hora con las incidencias registradas por aseguradora
 - Integración entre sistemas mediante APIs REST y webhooks
 
 `n8n` `APIs REST` `Webhooks` `JSON`
